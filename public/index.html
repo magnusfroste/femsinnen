@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fem sinnen – se, höra, lukta, smaka, känna</title>
+<meta name="description" content="Vilket sinne använder du? Tryck på ögat, örat, näsan, tungan eller handen. Biologi åk 1–3 i tolv uppgifter.">
+<meta property="og:title" content="Fem sinnen">
+<meta property="og:description" content="Se, höra, lukta, smaka och känna – tolv uppgifter för åk 1–3.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://femsinnen.shipholm.dev/kort.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://femsinnen.shipholm.dev/">
+<meta name="skolappar:kotten" content="top-left">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-08">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--papper:#f7f2e6;--text:#2f2a24;--accent:#3f6f8f;--mork:#2f566e;--ljus:#d7e6ef;--stjarn:#e8b53a;--fel:#c0392b;--kort:#fffdf7;}
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hud" id="hud">
+  <div class="hud-rad">
+    <span class="hud-niva" id="hudniva" role="status">Nivå 1</span>
+    <span class="hud-upg" id="hudupg" role="status">1/4</span>
+    <span class="hud-stjarnor" id="hudstjarnor" role="status">0 ★</span>
+    <button class="hud-knapp" id="ljudknapp" aria-label="Stäng av ljud">🔊</button>
+  </div>
+</header>
+
+<main id="spela" hidden>
+  <div class="scen" id="scen" aria-hidden="true"></div>
+
+  <p class="fragrad" id="fragrad">Hur märker du det?</p>
+
+  <div class="kortrad" id="kortrad" role="group" aria-label="Välj sinne"></div>
+
+  <p class="forklaring" id="forklaring" role="status" hidden></p>
+
+  <div class="nastarad" id="nastarad">
+    <button class="nasta" id="nasta" hidden aria-label="Nästa uppgift">Nästa</button>
+  </div>
+</main>
+
+<div id="startskarm" class="skarm">
+  <div class="start-lada">
+    <h1>Fem sinnen</h1>
+    <p class="underrubrik">Du ser en regnbåge och hör en klocka. Vilken del av kroppen använder du då? Tryck på rätt kort.</p>
+    <button class="play" aria-label="Börja spela">Börja</button>
+    <details class="vuxen">
+      <summary>För dig som är vuxen</summary>
+      <p>Fem sinnen tränar de fem sinnena och vilken kroppsdel som hör ihop med varje sinne: ögat ser, örat hör, näsan luktar, tungan smakar och huden känner. Nivå 1 har tre kort, nivå 2 fyra och nivå 3 alla fem – svårigheten ökar genom fler val, inte genom klocka eller poäng.</p>
+      <p><strong>Biologi åk 1–3.</strong> Eleven får koppla en vardaglig händelse till rätt sinne och rätt kroppsdel, och möter en kort förklaring efter varje svar.</p>
+      <p class="lgr22">Kursplan, biologi åk 1–3: ”Människans upplevelser av ljus, ljud, värme, smak och doft med hjälp av olika sinnen.”</p>
+      <p>Alla bilder är ritade i kod. Tolv uppgifter i tre nivåer. Ett fel kostar ingen stjärna; efter två fel pulserar rätt kort. Fakta bygger på grundläggande lärobokskunskap om sinnena och huden som känner värme, kyla och beröring. Röst: OmniVoice · CC BY-NC. Inga uppgifter om barn sparas.</p>
+      <p class="version">Version 1 · uppdaterad 2026-12-08</p>
+    </details>
+  </div>
+</div>
+
+<div id="nivaklar" class="skarm" hidden>
+  <div class="start-lada">
+    <h2 id="niva-titel">Nivån är klar!</h2>
+    <p class="underrubrik" id="niva-stjarnor">4 uppgifter gjorda · 4 stjärnor</p>
+    <button class="play" id="niva-vidare">Nästa nivå</button>
+  </div>
+</div>
+
+<div id="slutskarm" class="skarm" hidden>
+  <div class="start-lada">
+    <h2>Alla nivåer är klara!</h2>
+    <p class="underrubrik" id="slut-rad">Nu kan du berätta vilket sinne du använder.</p>
+    <p class="slutstjarnor" id="slut-stjarnor">★ 12 av 12</p>
+    <button class="play" id="spela-igen">Spela igen</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
